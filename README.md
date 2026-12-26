@@ -6,7 +6,9 @@ one of the EASIEST coding languages EVER
 
 ## status and where to download
 
-OUT
+OUT now
+
+[download latest](https://github.com/AtlasOs-Official/firecode/releases/tag/v1)
 
 ### LEARN
 
