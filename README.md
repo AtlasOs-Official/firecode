@@ -8,7 +8,7 @@ one of the EASIEST coding languages EVER
 
 OUT now
 
-[download latest](https://github.com/AtlasOs-Official/firecode/releases/tag/v1)
+[download latest](https://github.com/AtlasOs-Official/firecode/releases/tag/v1.5)
 
 ### LEARN
 
