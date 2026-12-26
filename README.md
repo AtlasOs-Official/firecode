@@ -6,7 +6,7 @@ one of the EASIEST coding languages EVER
 
 ## status and where to download
 
-NOT OUT
+OUT
 
 ### LEARN
 
